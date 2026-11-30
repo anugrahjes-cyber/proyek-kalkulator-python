@@ -1,3 +1,4 @@
+# Program menghitung pangkat dan modulus
 def pangkat(a, b):
     return a ** b
 
