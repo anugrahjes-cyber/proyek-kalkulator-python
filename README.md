@@ -64,6 +64,7 @@ flowchart TD
 | No | Nama Lengkap | NIM | Akun GitHub | Peran & Kontribusi |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | *[Anugrah Jeskal Selah]* | *[260211060004]* | [@anugrahjes-cyber](https://github.com/anugrahjes-cyber) | Pengembangan modul `main.py` & repository owner |
-| 2 | *Marvel Edward Lapian* | *260211060077* | [@marvellapian](https://github.com/izakhormati07-png) | Pengembangan modul `pangkat_modulus.py` & collabolator |
-| 3 | *[Izak Barnabas Hormati]* | *[260211060097]* | [@izakhormati07-png](https://github.com/username-github) | Pengembangan modul `tambah_kurang.py` & collabolator |
-| 4 | *[Marcello Adriano Manoppo]* | *[260211060113]* | [@username-github](https://github.com/username-github) | Penyusunan dokumentasi `kali_bagi.py`, & collabolator |
+| 2 | *Marvel Edward Lapian* | *260211060077* | [@marvellapian](https://github.com/marvellapian) | Pengembangan modul `pangkat_modulus.py` & collabolator |
+| 3 | *[Izak Barnabas Hormati]* | *[260211060097]* | [@izakhormati07-png](https://github.com/izakhormati07-png) | Pengembangan modul `tambah_kurang.py` & collabolator |
+| 4 | *[Marcello Adriano Manoppo]* | *[260211060113]* | [@marchellomanoppo12-oss
+](https://github.com/marchellomanoppo12-oss) | Penyusunan dokumentasi `kali_bagi.py`, & collabolator |
