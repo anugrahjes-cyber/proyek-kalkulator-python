@@ -57,3 +57,13 @@ flowchart TD
    * **Pilihan 5 & 6:** Memanggil fungsi perpangkatan dan modulus pada `pangkat_modulus.py`.
 5. **Menampilkan Hasil & Iterasi Berulang:**
    Hasil perhitungan dari masing-masing modul dikembalikan ke `main.py` untuk dicetak ke layar, lalu garis alur kembali ke tampilan menu utama agar pengguna dapat melakukan perhitungan berikutnya.
+
+
+## Daftar Kontributor
+
+| No | Nama Lengkap | NIM | Akun GitHub | Peran & Kontribusi |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | *[Anugrah Jeskal Selah]* | *[260211060004]* | [@anugrahjes-cyber](https://github.com/anugrahjes-cyber) | Pengembangan modul `main.py` & repository owner |
+| 2 | *Marvel Edward Lapian* | *260211060077* | [@marvellapian](https://github.com/izakhormati07-png) | Pengembangan modul `pangkat_modulus.py` & collabolator |
+| 3 | *[Izak Barnabas Hormati]* | *[260211060097]* | [@izakhormati07-png](https://github.com/username-github) | Pengembangan modul `tambah_kurang.py` & collabolator |
+| 4 | *[Marcello Adriano Manoppo]* | *[260211060113]* | [@username-github](https://github.com/username-github) | Penyusunan dokumentasi `kali_bagi.py`, & collabolator |
