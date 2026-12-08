@@ -23,7 +23,7 @@ Perangkat lunak berbasis konsol ini dirancang menggunakan bahasa pemrograman Pyt
 3. Ikuti instruksi interaktif yang muncul di layar untuk melakukan perhitungan.
 
 ## Dokumentasi Teknis
-### 1. Diagram Flowchart Sistem
+### Diagram Flowchart Sistem
 ```mermaid
 flowchart TD
     A([Mulai]) --> B[/Tampilkan Menu Utama:<br/>1. Tambah | 2. Kurang | 3. Kali<br/>4. Bagi | 5. Pangkat | 6. Modulus | 0. Keluar/]
@@ -41,19 +41,19 @@ flowchart TD
     K --> M
     L --> M
     M --> B
+```
 
-Penjelasan Alur Sistem (Flowchart)
-Mulai & Tampilan Menu Utama:
-Saat file main.py dijalankan, program memasuki perulangan (while True) dan mencetak daftar menu operasi kalkulator beserta opsi keluar (0) di layar terminal.
-Input Pilihan & Kondisi Keluar (Pilihan == 0?):
-Sistem membaca input pilihan menu dari pengguna. Jika pengguna memasukkan angka 0, alur program langsung mengarah ke terminator Selesai dan menghentikan program.
-Validasi Nomor Menu (Pilihan Valid 1 - 6?):
-Jika input pengguna berada di luar angka 1 sampai 6, program menampilkan pesan kesalahan ("Pilihan tidak valid!") dan mengembalikan alur ke tampilan menu utama tanpa menghentikan aplikasi.
-Input Bilangan & Pemanggilan Modul Fungsi:
-Jika pilihan menu valid, pengguna diminta memasukkan dua buah bilangan (float). Selanjutnya, program meneruskan nilai tersebut ke modul terkait:
-Pilihan 1 & 2: Memanggil fungsi penjumlahan dan pengurangan pada tambah_kurang.py.
-Pilihan 3 & 4: Memanggil fungsi perkalian dan pembagian pada kali_bagi.py (dilengkapi validasi untuk mencegah pembagian dengan angka 0).
-Pilihan 5 & 6: Memanggil fungsi perpangkatan dan modulus pada pangkat_modulus.py.
-Menampilkan Hasil & Iterasi Berulang:
-Hasil perhitungan dari masing-masing modul dikembalikan ke main.py untuk dicetak ke layar, lalu garis alur kembali ke tampilan menu utama agar pengguna dapat melakukan perhitungan berikutnya.
-
+### Penjelasan Alur Sistem (Flowchart)
+1. **Mulai & Tampilan Menu Utama:**
+   Saat file `main.py` dijalankan, program memasuki perulangan (`while True`) dan mencetak daftar menu operasi kalkulator beserta opsi keluar (`0`) di layar terminal.
+2. **Input Pilihan & Kondisi Keluar (`Pilihan == 0?`):**
+   Sistem membaca input pilihan menu dari pengguna. Jika pengguna memasukkan angka `0`, alur program langsung mengarah ke terminator **Selesai** dan menghentikan program.
+3. **Validasi Nomor Menu (`Pilihan Valid 1 - 6?`):**
+   Jika input pengguna berada di luar angka `1` sampai `6`, program menampilkan pesan kesalahan (*"Pilihan tidak valid!"*) dan mengembalikan alur ke tampilan menu utama tanpa menghentikan aplikasi.
+4. **Input Bilangan & Pemanggilan Modul Fungsi:**
+   Jika pilihan menu valid, pengguna diminta memasukkan dua buah bilangan (`float`). Selanjutnya, program meneruskan nilai tersebut ke modul terkait:
+   * **Pilihan 1 & 2:** Memanggil fungsi penjumlahan dan pengurangan pada `tambah_kurang.py`.
+   * **Pilihan 3 & 4:** Memanggil fungsi perkalian dan pembagian pada `kali_bagi.py` (dilengkapi validasi untuk mencegah pembagian dengan angka `0`).
+   * **Pilihan 5 & 6:** Memanggil fungsi perpangkatan dan modulus pada `pangkat_modulus.py`.
+5. **Menampilkan Hasil & Iterasi Berulang:**
+   Hasil perhitungan dari masing-masing modul dikembalikan ke `main.py` untuk dicetak ke layar, lalu garis alur kembali ke tampilan menu utama agar pengguna dapat melakukan perhitungan berikutnya.
